@@ -1,0 +1,65 @@
+# Compiled binaries and libraries
+*.exe
+*.out
+*.app
+a.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.dSYM/
+*.pch
+*.gch
+
+# Build output and CMake-generated files
+build/
+build-*/
+cmake-build-*/
+bin/
+obj/
+Debug/
+Release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+.ninja_log
+.ninja_deps
+
+# Local IDE and editor files
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+*~
+
+# Advent of Code personal puzzle inputs
+input/
+inputs/
+input.txt
+input-*.txt
+input_*.txt
+*.input
+
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+.session
+session.txt
+.aoc-session
+
+# Logs and OS-generated files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
